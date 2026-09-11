@@ -3,15 +3,24 @@
 </p>
 
 <h1 align="center">👋 About CloudDrove</h1>
-<p align="center"><em>DevOps-first company building reliable, secure, and cost-efficient cloud-native solutions.</em></p>
+<p align="center"><em>AI-operated cloud platforms. Human-signed.</em></p>
+<p align="center">
+  <a href="https://clouddrove.com/#contact"><b>Get a free AI-assisted assessment</b></a> ·
+  <a href="https://clouddrove.com"><b>clouddrove.com</b></a> ·
+  <a href="mailto:business@clouddrove.com"><b>business@clouddrove.com</b></a>
+</p>
 
 
 
 ---
 ## 🌟 About CloudDrove  
 
-CloudDrove is not just a DevOps company — **we're your partner in cloud transformation**.  
-We help organizations accelerate their cloud journey with laser focus on **automation, cost optimization, and security**, while making operations smoother, predictable, and resilient.  
+CloudDrove is an **AI-operated cloud and DevOps partner** based in Toronto, Canada.  
+We design, build and run production platforms for growth-stage SaaS, healthcare and fintech teams (Kubernetes, CI/CD, Terraform, observability and security) and operate them 24x7 with **purpose-built AI agents supervised by senior engineers**.
+
+Six agents audit infrastructure, cut cost, watch cluster health, triage incidents and diagnose failed pipelines around the clock. **A named engineer reviews every agent finding — zero autonomous production changes.**
+
+The repositories below are the proof: 200+ Terraform modules and DevOps tools, 1.3k+ stars, the same code we run on customer platforms.
 
 ---
 
@@ -287,10 +296,10 @@ Our expertise spans a wide range of cutting-edge technologies and tools to deliv
 
   <!-- Card 4 -->
   <tr>
-    <td align="center" width="70">🌦️</td>
+    <td align="center" width="70">✍️</td>
     <td align="left">
-      <b>Multi-Cloud Consistency</b><br/>
-      Utilizing the same proven patterns and practices across AWS, Azure, GCP, and DigitalOcean to eliminate vendor lock-in.
+      <b>Agents Operate, Humans Sign Off</b><br/>
+      Six purpose-built agents watch your platform 24x7. Every finding is reviewed by a named senior engineer before anything changes in production.
     </td>
   </tr>
   <tr><td colspan="2"><hr/></td></tr>
@@ -316,6 +325,10 @@ Our expertise spans a wide range of cutting-edge technologies and tools to deliv
 | **Helm Charts** | [helm-charts](https://github.com/clouddrove/helm-charts) |
 | **GitHub Actions** | [Shared workflows to standardise CI/CD](https://github.com/clouddrove/github-shared-workflows) |
 | Smurf | [Smurf](https://smurf.clouddrove.com/)
+
+> **Using our modules in production?** We wrote them, and we run them for a living.
+> CloudDrove offers managed cloud platform operations (build + 24x7 agent-operated run, with a named engineer on every change).
+> [**Get a free AI-assisted assessment**](https://clouddrove.com/#contact) · [business@clouddrove.com](mailto:business@clouddrove.com)
 
 ---
 ## 🏗️ Join Our Slack Community
