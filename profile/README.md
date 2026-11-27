@@ -5,7 +5,7 @@
 <h1 align="center">👋 About CloudDrove</h1>
 <p align="center"><em>AI-operated cloud platforms. Human-signed.</em></p>
 <p align="center">
-  <a href="https://clouddrove.com/#contact"><b>Get a free AI-assisted assessment</b></a> ·
+  <a href="https://clouddrove.com/contact"><b>Get a free AI-assisted assessment</b></a> ·
   <a href="https://clouddrove.com"><b>clouddrove.com</b></a> ·
   <a href="mailto:business@clouddrove.com"><b>business@clouddrove.com</b></a>
 </p>
@@ -20,7 +20,7 @@ We design, build and run production platforms for growth-stage SaaS, healthcare 
 
 Six agents audit infrastructure, cut cost, watch cluster health, triage incidents and diagnose failed pipelines around the clock. **A named engineer reviews every agent finding — zero autonomous production changes.**
 
-The repositories below are the proof: 200+ Terraform modules and DevOps tools, 1.3k+ stars, the same code we run on customer platforms.
+The repositories below are the proof: 200+ open-source repos and modules, 100+ Terraform modules on the Terraform Registry, 1.3k+ stars, the same code we run on customer platforms.
 
 ---
 
@@ -325,10 +325,14 @@ Our expertise spans a wide range of cutting-edge technologies and tools to deliv
 | **Helm Charts** | [helm-charts](https://github.com/clouddrove/helm-charts) |
 | **GitHub Actions** | [Shared workflows to standardise CI/CD](https://github.com/clouddrove/github-shared-workflows) |
 | Smurf | [Smurf](https://smurf.clouddrove.com/)
+| **DevOps tools** | [Naoru, explains failed CI/CD runs on the pull request](https://clouddrove.com/naoru), [SyncerD, mirrors container images into ECR, ACR, GCR and GHCR](https://clouddrove.com/syncerd) |
+| **Everything in one place** | [CloudDrove open-source Terraform modules and DevOps tools](https://clouddrove.com/open-source) |
+
+**Products built or run by CloudDrove:** [Xplorr cloud cost intelligence](https://xplorr.io) · [Varman compliance automation](https://www.varman.io) · [Morgenruf, the open-source Slack standup bot](https://morgenruf.dev)
 
 > **Using our modules in production?** We wrote them, and we run them for a living.
 > CloudDrove offers managed cloud platform operations (build + 24x7 agent-operated run, with a named engineer on every change).
-> [**Get a free AI-assisted assessment**](https://clouddrove.com/#contact) · [business@clouddrove.com](mailto:business@clouddrove.com)
+> [**Get a free AI-assisted assessment**](https://clouddrove.com/contact) · [business@clouddrove.com](mailto:business@clouddrove.com)
 
 ---
 ## 🏗️ Join Our Slack Community
